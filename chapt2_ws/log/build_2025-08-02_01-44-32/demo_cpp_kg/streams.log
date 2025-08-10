@@ -1,0 +1,22 @@
+[0.007s] Invoking command in '/home/sw/chapt2/chapt2_ws/build/demo_cpp_kg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sw/chapt2/install/demo_python_pkg:/opt/ros/foxy CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/sw/chapt2/chapt2_ws/build/demo_cpp_kg -- -j20 -l20
+[0.063s] [100%] Built target cpp_node
+[0.080s] Invoked command in '/home/sw/chapt2/chapt2_ws/build/demo_cpp_kg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sw/chapt2/install/demo_python_pkg:/opt/ros/foxy CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/sw/chapt2/chapt2_ws/build/demo_cpp_kg -- -j20 -l20
+[0.114s] Invoking command in '/home/sw/chapt2/chapt2_ws/build/demo_cpp_kg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sw/chapt2/install/demo_python_pkg:/opt/ros/foxy CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/sw/chapt2/chapt2_ws/build/demo_cpp_kg
+[0.120s] -- Install configuration: ""
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/lib/demo_cpp_kg/cpp_node
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/share/ament_index/resource_index/package_run_dependencies/demo_cpp_kg
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/share/ament_index/resource_index/parent_prefix_path/demo_cpp_kg
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/share/demo_cpp_kg/environment/ament_prefix_path.sh
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/share/demo_cpp_kg/environment/ament_prefix_path.dsv
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/share/demo_cpp_kg/environment/path.sh
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/share/demo_cpp_kg/environment/path.dsv
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/share/demo_cpp_kg/local_setup.bash
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/share/demo_cpp_kg/local_setup.sh
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/share/demo_cpp_kg/local_setup.zsh
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/share/demo_cpp_kg/local_setup.dsv
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/share/demo_cpp_kg/package.dsv
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/share/ament_index/resource_index/packages/demo_cpp_kg
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/share/demo_cpp_kg/cmake/demo_cpp_kgConfig.cmake
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/share/demo_cpp_kg/cmake/demo_cpp_kgConfig-version.cmake
+[0.120s] -- Up-to-date: /home/sw/chapt2/chapt2_ws/install/demo_cpp_kg/share/demo_cpp_kg/package.xml
+[0.123s] Invoked command in '/home/sw/chapt2/chapt2_ws/build/demo_cpp_kg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sw/chapt2/install/demo_python_pkg:/opt/ros/foxy CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/sw/chapt2/chapt2_ws/build/demo_cpp_kg

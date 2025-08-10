@@ -1,0 +1,22 @@
+[0.262s] Invoking command in '/home/sw/chapt2/chapt2_ws/demo_python_pkg': AMENT_PREFIX_PATH=/home/sw/chapt2/chapt2_ws/install/demo_cpp_kg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sw/chapt2/chapt2_ws/install/demo_cpp_kg:${CMAKE_PREFIX_PATH} CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/sw/chapt2/chapt2_ws/build/demo_python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sw/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/demo_python_pkg build --build-base /home/sw/chapt2/chapt2_ws/build/demo_python_pkg/build install --record /home/sw/chapt2/chapt2_ws/build/demo_python_pkg/install.log --install-scripts $base/lib/demo_python_pkg --single-version-externally-managed install_data
+[0.349s] running egg_info
+[0.349s] writing ../build/demo_python_pkg/demo_python_pkg.egg-info/PKG-INFO
+[0.350s] writing dependency_links to ../build/demo_python_pkg/demo_python_pkg.egg-info/dependency_links.txt
+[0.350s] writing entry points to ../build/demo_python_pkg/demo_python_pkg.egg-info/entry_points.txt
+[0.350s] writing requirements to ../build/demo_python_pkg/demo_python_pkg.egg-info/requires.txt
+[0.350s] writing top-level names to ../build/demo_python_pkg/demo_python_pkg.egg-info/top_level.txt
+[0.364s] reading manifest file '../build/demo_python_pkg/demo_python_pkg.egg-info/SOURCES.txt'
+[0.365s] writing manifest file '../build/demo_python_pkg/demo_python_pkg.egg-info/SOURCES.txt'
+[0.365s] running build
+[0.365s] running build_py
+[0.365s] running install
+[0.365s] running install_lib
+[0.366s] running install_data
+[0.366s] copying package.xml -> /home/sw/chapt2/chapt2_ws/install/demo_python_pkg/share/demo_python_pkg
+[0.366s] running install_egg_info
+[0.367s] removing '/home/sw/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.8/site-packages/demo_python_pkg-0.0.0-py3.8.egg-info' (and everything under it)
+[0.367s] Copying ../build/demo_python_pkg/demo_python_pkg.egg-info to /home/sw/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.8/site-packages/demo_python_pkg-0.0.0-py3.8.egg-info
+[0.367s] running install_scripts
+[0.375s] Installing python_node script to /home/sw/chapt2/chapt2_ws/install/demo_python_pkg/lib/demo_python_pkg
+[0.375s] writing list of installed files to '/home/sw/chapt2/chapt2_ws/build/demo_python_pkg/install.log'
+[0.384s] Invoked command in '/home/sw/chapt2/chapt2_ws/demo_python_pkg' returned '0': AMENT_PREFIX_PATH=/home/sw/chapt2/chapt2_ws/install/demo_cpp_kg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sw/chapt2/chapt2_ws/install/demo_cpp_kg:${CMAKE_PREFIX_PATH} CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/sw/chapt2/chapt2_ws/build/demo_python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sw/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../build/demo_python_pkg build --build-base /home/sw/chapt2/chapt2_ws/build/demo_python_pkg/build install --record /home/sw/chapt2/chapt2_ws/build/demo_python_pkg/install.log --install-scripts $base/lib/demo_python_pkg --single-version-externally-managed install_data

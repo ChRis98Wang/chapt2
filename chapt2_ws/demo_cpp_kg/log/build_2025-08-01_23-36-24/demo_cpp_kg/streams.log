@@ -1,0 +1,71 @@
+[0.006s] Invoking command in '/home/sw/chapt2/demo_cpp_kg/build/demo_cpp_kg': CMAKE_PREFIX_PATH=/opt/ros/foxy CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/sw/chapt2/demo_cpp_kg -DCMAKE_INSTALL_PREFIX=/home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg
+[0.048s] -- The C compiler identification is GNU 9.4.0
+[0.095s] -- The CXX compiler identification is GNU 9.4.0
+[0.097s] -- Check for working C compiler: /usr/bin/cc
+[0.152s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.152s] -- Detecting C compiler ABI info
+[0.215s] -- Detecting C compiler ABI info - done
+[0.223s] -- Detecting C compile features
+[0.223s] -- Detecting C compile features - done
+[0.225s] -- Check for working CXX compiler: /usr/bin/c++
+[0.285s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.286s] -- Detecting CXX compiler ABI info
+[0.339s] -- Detecting CXX compiler ABI info - done
+[0.344s] -- Detecting CXX compile features
+[0.345s] -- Detecting CXX compile features - done
+[0.346s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.357s] -- Found PythonInterp: /home/sw/miniconda3/bin/python3 (found suitable version "3.8.19", minimum required is "3") 
+[0.357s] -- Using PYTHON_EXECUTABLE: /home/sw/miniconda3/bin/python3
+[0.431s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[0.451s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.453s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[0.500s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[0.515s] -- Found FastRTPS: /opt/ros/foxy/include  
+[0.551s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.576s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[0.577s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.577s] -- Looking for pthread.h
+[0.624s] -- Looking for pthread.h - found
+[0.624s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.678s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[0.678s] -- Looking for pthread_create in pthreads
+[0.725s] -- Looking for pthread_create in pthreads - not found
+[0.725s] -- Looking for pthread_create in pthread
+[0.782s] -- Looking for pthread_create in pthread - found
+[0.782s] -- Found Threads: TRUE  
+[0.859s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[0.910s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.910s] -- Configured cppcheck include dirs: 
+[0.910s] -- Configured cppcheck exclude dirs and/or files: 
+[0.911s] -- Added test 'lint_cmake' to check CMake code style
+[0.914s] -- Added test 'uncrustify' to check C / C++ code style
+[0.914s] -- Configured uncrustify additional arguments: 
+[0.915s] -- Added test 'xmllint' to check XML markup files
+[0.916s] -- Configuring done
+[0.919s] -- Generating done
+[0.920s] -- Build files have been written to: /home/sw/chapt2/demo_cpp_kg/build/demo_cpp_kg
+[0.923s] Invoked command in '/home/sw/chapt2/demo_cpp_kg/build/demo_cpp_kg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/sw/chapt2/demo_cpp_kg -DCMAKE_INSTALL_PREFIX=/home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg
+[0.925s] Invoking command in '/home/sw/chapt2/demo_cpp_kg/build/demo_cpp_kg': CMAKE_PREFIX_PATH=/opt/ros/foxy CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/sw/chapt2/demo_cpp_kg/build/demo_cpp_kg -- -j20 -l20
+[0.949s] [35m[1mScanning dependencies of target cpp_node[0m
+[0.968s] [ 50%] [32mBuilding CXX object CMakeFiles/cpp_node.dir/src/cpp_node.cpp.o[0m
+[1.662s] [100%] [32m[1mLinking CXX executable cpp_node[0m
+[1.729s] [100%] Built target cpp_node
+[1.735s] Invoked command in '/home/sw/chapt2/demo_cpp_kg/build/demo_cpp_kg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/sw/chapt2/demo_cpp_kg/build/demo_cpp_kg -- -j20 -l20
+[1.767s] Invoking command in '/home/sw/chapt2/demo_cpp_kg/build/demo_cpp_kg': CMAKE_PREFIX_PATH=/opt/ros/foxy CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/sw/chapt2/demo_cpp_kg/build/demo_cpp_kg
+[1.773s] -- Install configuration: ""
+[1.773s] -- Installing: /home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg/share/ament_index/resource_index/package_run_dependencies/demo_cpp_kg
+[1.773s] -- Installing: /home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg/share/ament_index/resource_index/parent_prefix_path/demo_cpp_kg
+[1.773s] -- Installing: /home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg/share/demo_cpp_kg/environment/ament_prefix_path.sh
+[1.773s] -- Installing: /home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg/share/demo_cpp_kg/environment/ament_prefix_path.dsv
+[1.773s] -- Installing: /home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg/share/demo_cpp_kg/environment/path.sh
+[1.773s] -- Installing: /home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg/share/demo_cpp_kg/environment/path.dsv
+[1.773s] -- Installing: /home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg/share/demo_cpp_kg/local_setup.bash
+[1.773s] -- Installing: /home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg/share/demo_cpp_kg/local_setup.sh
+[1.773s] -- Installing: /home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg/share/demo_cpp_kg/local_setup.zsh
+[1.773s] -- Installing: /home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg/share/demo_cpp_kg/local_setup.dsv
+[1.773s] -- Installing: /home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg/share/demo_cpp_kg/package.dsv
+[1.773s] -- Installing: /home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg/share/ament_index/resource_index/packages/demo_cpp_kg
+[1.774s] -- Installing: /home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg/share/demo_cpp_kg/cmake/demo_cpp_kgConfig.cmake
+[1.774s] -- Installing: /home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg/share/demo_cpp_kg/cmake/demo_cpp_kgConfig-version.cmake
+[1.774s] -- Installing: /home/sw/chapt2/demo_cpp_kg/install/demo_cpp_kg/share/demo_cpp_kg/package.xml
+[1.774s] Invoked command in '/home/sw/chapt2/demo_cpp_kg/build/demo_cpp_kg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/sw/chapt2/demo_cpp_kg/build/demo_cpp_kg

@@ -1,0 +1,41 @@
+[0.276s] Invoking command in '/home/sw/chapt2/chapt2_ws/demo_python_pkg': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/sw/chapt2/build/demo_python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sw/chapt2/install/demo_python_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/demo_python_pkg build --build-base /home/sw/chapt2/build/demo_python_pkg/build install --record /home/sw/chapt2/build/demo_python_pkg/install.log --install-scripts $base/lib/demo_python_pkg --single-version-externally-managed install_data
+[0.364s] running egg_info
+[0.364s] creating ../../build/demo_python_pkg/demo_python_pkg.egg-info
+[0.364s] writing ../../build/demo_python_pkg/demo_python_pkg.egg-info/PKG-INFO
+[0.364s] writing dependency_links to ../../build/demo_python_pkg/demo_python_pkg.egg-info/dependency_links.txt
+[0.364s] writing entry points to ../../build/demo_python_pkg/demo_python_pkg.egg-info/entry_points.txt
+[0.365s] writing requirements to ../../build/demo_python_pkg/demo_python_pkg.egg-info/requires.txt
+[0.365s] writing top-level names to ../../build/demo_python_pkg/demo_python_pkg.egg-info/top_level.txt
+[0.366s] writing manifest file '../../build/demo_python_pkg/demo_python_pkg.egg-info/SOURCES.txt'
+[0.380s] reading manifest file '../../build/demo_python_pkg/demo_python_pkg.egg-info/SOURCES.txt'
+[0.380s] writing manifest file '../../build/demo_python_pkg/demo_python_pkg.egg-info/SOURCES.txt'
+[0.380s] running build
+[0.380s] running build_py
+[0.380s] creating /home/sw/chapt2/build/demo_python_pkg/build
+[0.380s] creating /home/sw/chapt2/build/demo_python_pkg/build/lib
+[0.380s] creating /home/sw/chapt2/build/demo_python_pkg/build/lib/demo_python_pkg
+[0.380s] copying demo_python_pkg/python_node.py -> /home/sw/chapt2/build/demo_python_pkg/build/lib/demo_python_pkg
+[0.380s] copying demo_python_pkg/__init__.py -> /home/sw/chapt2/build/demo_python_pkg/build/lib/demo_python_pkg
+[0.380s] copying demo_python_pkg/person_node.py -> /home/sw/chapt2/build/demo_python_pkg/build/lib/demo_python_pkg
+[0.380s] running install
+[0.380s] running install_lib
+[0.381s] creating /home/sw/chapt2/install/demo_python_pkg/lib/python3.8/site-packages/demo_python_pkg
+[0.381s] copying /home/sw/chapt2/build/demo_python_pkg/build/lib/demo_python_pkg/python_node.py -> /home/sw/chapt2/install/demo_python_pkg/lib/python3.8/site-packages/demo_python_pkg
+[0.381s] copying /home/sw/chapt2/build/demo_python_pkg/build/lib/demo_python_pkg/__init__.py -> /home/sw/chapt2/install/demo_python_pkg/lib/python3.8/site-packages/demo_python_pkg
+[0.381s] copying /home/sw/chapt2/build/demo_python_pkg/build/lib/demo_python_pkg/person_node.py -> /home/sw/chapt2/install/demo_python_pkg/lib/python3.8/site-packages/demo_python_pkg
+[0.381s] byte-compiling /home/sw/chapt2/install/demo_python_pkg/lib/python3.8/site-packages/demo_python_pkg/python_node.py to python_node.cpython-38.pyc
+[0.381s] byte-compiling /home/sw/chapt2/install/demo_python_pkg/lib/python3.8/site-packages/demo_python_pkg/__init__.py to __init__.cpython-38.pyc
+[0.382s] byte-compiling /home/sw/chapt2/install/demo_python_pkg/lib/python3.8/site-packages/demo_python_pkg/person_node.py to person_node.cpython-38.pyc
+[0.382s] running install_data
+[0.382s] creating /home/sw/chapt2/install/demo_python_pkg/share/ament_index
+[0.382s] creating /home/sw/chapt2/install/demo_python_pkg/share/ament_index/resource_index
+[0.382s] creating /home/sw/chapt2/install/demo_python_pkg/share/ament_index/resource_index/packages
+[0.382s] copying resource/demo_python_pkg -> /home/sw/chapt2/install/demo_python_pkg/share/ament_index/resource_index/packages
+[0.382s] copying package.xml -> /home/sw/chapt2/install/demo_python_pkg/share/demo_python_pkg
+[0.382s] running install_egg_info
+[0.383s] Copying ../../build/demo_python_pkg/demo_python_pkg.egg-info to /home/sw/chapt2/install/demo_python_pkg/lib/python3.8/site-packages/demo_python_pkg-0.0.0-py3.8.egg-info
+[0.383s] running install_scripts
+[0.390s] Installing person_node script to /home/sw/chapt2/install/demo_python_pkg/lib/demo_python_pkg
+[0.390s] Installing python_node script to /home/sw/chapt2/install/demo_python_pkg/lib/demo_python_pkg
+[0.390s] writing list of installed files to '/home/sw/chapt2/build/demo_python_pkg/install.log'
+[0.400s] Invoked command in '/home/sw/chapt2/chapt2_ws/demo_python_pkg' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/sw/chapt2/build/demo_python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sw/chapt2/install/demo_python_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/demo_python_pkg build --build-base /home/sw/chapt2/build/demo_python_pkg/build install --record /home/sw/chapt2/build/demo_python_pkg/install.log --install-scripts $base/lib/demo_python_pkg --single-version-externally-managed install_data

@@ -1,0 +1,10 @@
+/home/sw/chapt2/chapt2_ws/build/demo_cpp_kg/CMakeFiles/install/strip.dir
+/home/sw/chapt2/chapt2_ws/build/demo_cpp_kg/CMakeFiles/install/local.dir
+/home/sw/chapt2/chapt2_ws/build/demo_cpp_kg/CMakeFiles/install.dir
+/home/sw/chapt2/chapt2_ws/build/demo_cpp_kg/CMakeFiles/list_install_components.dir
+/home/sw/chapt2/chapt2_ws/build/demo_cpp_kg/CMakeFiles/rebuild_cache.dir
+/home/sw/chapt2/chapt2_ws/build/demo_cpp_kg/CMakeFiles/edit_cache.dir
+/home/sw/chapt2/chapt2_ws/build/demo_cpp_kg/CMakeFiles/test.dir
+/home/sw/chapt2/chapt2_ws/build/demo_cpp_kg/CMakeFiles/cpp_node.dir
+/home/sw/chapt2/chapt2_ws/build/demo_cpp_kg/CMakeFiles/demo_cpp_kg_uninstall.dir
+/home/sw/chapt2/chapt2_ws/build/demo_cpp_kg/CMakeFiles/uninstall.dir
